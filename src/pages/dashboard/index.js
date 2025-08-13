@@ -1,0 +1,10 @@
+export * from "@/pages/dashboard/home";
+export * from "@/pages/dashboard/profile";
+export * from "@/pages/dashboard/Transactions";
+export * from "@/pages/dashboard/notifications";
+export { default as AdminProjects } from "@/pages/dashboard/AdminProjects";
+export { default as AdminTransactions } from "@/pages/dashboard/AdminTransactions";
+export { default as AdminUsers } from "@/pages/dashboard/AdminUsers";
+export { default as Projects } from "@/pages/dashboard/Projects";
+export { default as Reports } from "@/pages/dashboard/Reports";
+export * from "@/pages/dashboard/Projects";
